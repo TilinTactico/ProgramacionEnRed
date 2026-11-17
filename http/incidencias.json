@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "tipo": "vulnerabilidad",
+    "descripcion": "Actualización forzada por PUT",
+    "estado": "abierta",
+    "hora": "2026-11-03 14:51:22"
+  },
+  {
+    "id": 2,
+    "tipo": "vulnerabilidad",
+    "descripcion": "Actualización forzada por PUT",
+    "estado": "abierta",
+    "hora": "2026-11-03 15:05:05"
+  },
+  {
+    "id": 3,
+    "tipo": "vulnerabilidad",
+    "descripcion": "Actualización forzada por PUT",
+    "estado": "abierta",
+    "hora": "2026-11-03 15:14:01"
+  },
+  {
+    "id": 4,
+    "tipo": "vulnerabilidad",
+    "descripcion": "Actualización forzada por PUT",
+    "estado": "abierta",
+    "hora": "2026-11-03 15:17:08"
+  },
+  {
+    "id": 5,
+    "tipo": "vulnerabilidad",
+    "descripcion": "Actualización forzada por PUT",
+    "estado": "abierta",
+    "hora": "2026-11-03 15:17:51"
+  },
+  {
+    "id": 6,
+    "tipo": "vulnerabilidad",
+    "descripcion": "Actualización forzada por PUT",
+    "estado": "abierta",
+    "hora": "2026-11-03 15:19:43"
+  },
+  {
+    "id": 7,
+    "tipo": "alerta",
+    "descripcion": "inicio de sesion sospechosa",
+    "estado": "abierta",
+    "hora": "2026-11-13 22:01:12"
+  }
+]
